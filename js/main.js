@@ -16,6 +16,10 @@ const DRIVE_IDS = {
   lesson9:  "1OYCSGsUmziqW7YeLY8GIt56uwI8dLRtC",              // Lesson 9 - When AI Gets It Wrong.pptx
   lesson10: "1n4Yp1jeGBwyirGyZJmOf_NJdcrLvXjEy",              // Lesson 10 - Build a Chatbot.pptx
   lesson11: "1CaG9qcXMTkK58W9ZJFc3cil73ykHd323",              // Lesson 11 - Showcase Day.pptx
+  lesson12: "1G2iCmbtzI3XxZk7cJqZKE_D-IMqutpNA",              // Lesson 12 - AI That Learns From Mistakes.pptx
+  lesson13: "1Wa_i4BTPSGoTPe5-fw9VQ8dS3ExVFwTQ",              // Lesson 13 - AI That Hears.pptx
+  lesson14: "17mIM9cs0QGGE4dY36j-he5zHgac3nE8k",              // Lesson 14 - AI and Your Data.pptx
+  lesson15: "1c67z_IhDHz2hnkY-zGuAV42XANYFpHOS",              // Lesson 15 - AI vs You.pptx
   facilitatorGuide: "PASTE_YOUR_FILE_ID_HERE",      // Facilitator_Guide.pdf (if you have one)
 };
 // ===== END CONFIG =====
@@ -41,6 +45,10 @@ var LESSON_ACCENT_COLORS = [
   "#EA580C", // 9  Orange
   "#4338CA", // 10 Indigo
   "#0E7490", // 11 Cyan
+  "#65A30D", // 12 Lime
+  "#BE185D", // 13 Rose
+  "#0891B2", // 14 Sky
+  "#B45309", // 15 Amber
 ];
 
 var LESSONS = [
@@ -142,6 +150,42 @@ var LESSONS = [
     tools: ["ML4Kids", "Scratch 3"],
     duration: "~40 min",
     key: "lesson11",
+  },
+  {
+    num: 12,
+    title: "AI That Learns From Mistakes",
+    desc: "Students discover reinforcement learning — AI that improves through trial, error, and rewards — via a hot/cold training game and live demos of AI teaching itself to play games.",
+    concepts: ["Reinforcement learning", "Trial and error", "Rewards"],
+    tools: ["Google AI Experiments", "Google Teachable Machine"],
+    duration: "~40 min",
+    key: "lesson12",
+  },
+  {
+    num: 13,
+    title: "AI That Hears",
+    desc: "Through sound-guessing games and hands-on audio training, students learn that AI hears wave patterns the way it sees pixels — then build a live sound classifier.",
+    concepts: ["Audio classification", "Sound waves", "Speech recognition"],
+    tools: ["Google Teachable Machine"],
+    duration: "~40 min",
+    key: "lesson13",
+  },
+  {
+    num: 14,
+    title: "AI and Your Data",
+    desc: "Students become data detectives, uncovering how apps learn about them from invisible digital footprints, then build a Scratch Privacy Checker that scores app data collection.",
+    concepts: ["Data privacy", "Digital footprint", "Data collection"],
+    tools: ["Scratch 3"],
+    duration: "~40 min",
+    key: "lesson14",
+  },
+  {
+    num: 15,
+    title: "AI vs You!",
+    desc: "Students play Rock-Paper-Scissors against a learning AI, then build a Scratch opponent that tracks their patterns and gets harder to beat over time.",
+    concepts: ["Pattern learning", "Prediction", "Game AI"],
+    tools: ["Scratch 3"],
+    duration: "~40 min",
+    key: "lesson15",
   },
 ];
 
