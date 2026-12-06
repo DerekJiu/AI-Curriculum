@@ -6,7 +6,7 @@ A free, open-access AI and machine learning curriculum for students ages 9–12.
 
 ## About
 
-11 interactive lessons (~40 minutes each) covering how AI recognizes images, understands language, makes recommendations, creates content, and can go wrong. Built for teachers, librarians, and community center coordinators — no CS background required. All tools are free and browser-based.
+15 interactive lessons (~40 minutes each) covering how AI recognizes images, understands language, makes recommendations, creates content, learns from feedback, and can go wrong. Built for teachers, librarians, and community center coordinators — no CS background required. All tools are free and browser-based.
 
 Created by Derek, a high school student in Houston, TX, who teaches coding and AI.
 
@@ -25,6 +25,10 @@ Created by Derek, a high school student in Houston, TX, who teaches coding and A
 | 9 | When AI Gets It Wrong — Fairness & Ethics | ML4Kids |
 | 10 | Let's Build a Chatbot! | ML4Kids, Scratch 3 |
 | 11 | Your AI Project — Showcase Day! | ML4Kids, Scratch 3 |
+| 12 | AI That Learns From Mistakes | Google AI Experiments, Google Teachable Machine |
+| 13 | AI That Hears | Google Teachable Machine |
+| 14 | AI and Your Data | Scratch 3 |
+| 15 | AI vs You! | Scratch 3 |
 
 Slide decks available on Google Drive (links on the site).
 
